@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "generate-pdf": "node generate-pdf.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}
